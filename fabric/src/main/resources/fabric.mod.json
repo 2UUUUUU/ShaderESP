@@ -1,0 +1,39 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${version}",
+    "name": "${mod_name}",
+    "description": "${description}",
+    "authors": ["${mod_author}"    ],
+    "contributors": [ "${credits}"],
+    "contact": {
+        "homepage": "${homepage}",
+        "issues": "${issues_page}",
+        "sources": "${sources}"
+    },
+    "license": "${license}",
+    "icon": "assets/reentityoutliner/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "main": [
+          "net.reentityoutliner.ReEntityOutliner"
+        ],
+        "modmenu": [
+            "net.reentityoutliner.config.ModMenuIntegration"
+        ]
+    },
+    "mixins": [
+        "${mod_id}.mixins.json",
+        "${mod_id}.fabric.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=${fabric_loader_version}",
+        "fabric-api": "*",
+        "minecraft": "~${minecraft_version}",
+        "java": ">=${java_version}"
+    },
+    "suggests": {
+        "modmenu": "*"
+    }
+}
+  
